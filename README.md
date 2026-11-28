@@ -85,6 +85,7 @@ The first 38 deals below were checked by Somi against the vendor's own pricing o
 | [**Bordfeed**](https://bordfeed.com/black-friday) | Job data API for agents and builders: 500,000+ live jobs from company hiring pages, by REST API, webhooks, email or MCP. | 50% off the first 3 months of Pro, Max or Ultra (Pro $79 → $39.50, Max $299 → $149.50, Ultra $999 → $499.50). Yearly plans: 50% off the first year. New subscriptions only (code: `BFCM50`) | 27 Nov 2026 – 4 Dec 2026 |
 | [**Context.dev**](https://www.context.dev/pricing) | Web search, scraping and crawling APIs for AI agents and applications. | 30% off any paid plan for one year: Developer $20 → $14 a month, Pro $90 → $63. New purchases, applied automatically, no code. | 27 Nov 2026 – 1 Dec 2026 |
 | [**APXY**](https://apxy.dev/) | Local HTTP debugging proxy with a CLI and MCP server, so coding agents can read the requests their code sends, then mock, replay and diff them. macOS and Linux. | 30% off APXY Pro: $99 → $69.30 one-time for 3 devices (code: `APXY2026`). No end date published. | Limited time |
+| [**12happy**](https://www.12hpy.com/pricing?utm_source=somi&utm_medium=deal-list&utm_campaign=black-friday-2026&utm_content=bf40#bf40) | Uptime monitoring and status pages for websites, APIs and cron jobs, with an MCP server so AI agents can create monitors and read incidents. Free plan: 50 monitors, checked every 5 minutes. | 40% off the first year of Pro, billed yearly: $144 → $86.40. New yearly Pro subscriptions (code: `BF40`) | 27 Nov 2026 – 1 Dec 2026 |
 
 ## Community-listed AI tools
 
