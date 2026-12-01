@@ -54,6 +54,7 @@ The first 38 deals below were checked by Somi against the vendor's own pricing o
 | [**A1**](https://www.a1.gallery/pricing?utm_source=somi&utm_medium=directory&utm_campaign=bf2026) | Gallery of real, live websites for design inspiration, with an MCP server so AI coding tools can pull real sections, fonts and colours. | 33% off A1 Pro yearly: $48 a year instead of $72, kept while you stay subscribed. No code needed. | 19 Nov 2026 – 30 Nov 2026 |
 | [**FireCut**](https://firecut.ai/pricing/all/) | AI video editing plugin for Premiere Pro & DaVinci Resolve. | 50% off new annual plans (Max $29.50/mo vs $59, Pro $17/mo vs $34, billed yearly), no code needed | 25 Nov 2026 – 30 Nov 2026 |
 | [**Shot Video**](https://shot.video/black-friday) | Multi-angle AI video recorder and auto-editor: record laptop camera, screen and audio, add any phone via QR code with no app install, and let AI auto-edit. | 79% off Creator yearly ($190 → $39/yr). No code needed. | 20 Nov 2026 – 1 Dec 2026 |
+| [**Molyin**](https://molyin.com/black-friday?utm_source=github_bfcm) | All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | Extra 20% off annual plans (up to 60% off monthly, from $7.99/mo) & 20% off never-expire credit packs (no code needed) | 1 Dec 2026 – 8 Dec 2026 |
 
 ## Websites
 
